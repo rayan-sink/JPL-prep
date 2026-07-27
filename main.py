@@ -1,2 +1,4 @@
-print("Hello JPL!")
-print("I am starting my engineering journey.")
+name = input("What is your name? ")
+
+print("Hello " + name + "!")
+print("Welcome to my JPL preparation journey.")
